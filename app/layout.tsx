@@ -4,7 +4,7 @@ import "./globals.css";
 
 const title = "HIVE AI Office｜你的 AI 团队正在工作";
 const description =
-  "一个可观察、可操作的多智能体虚拟办公室。给团队下达目标，看见 AI 员工自动分工、走动协作并共同交付。";
+  "一个可配置模型与 Skill 的多智能体虚拟办公室。主管 Agent 自动或按指定员工分派任务，专业员工调用各自能力协作交付。";
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
